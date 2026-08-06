@@ -1,0 +1,542 @@
+/* ===========================
+   RESET
+=========================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ===========================
+   BODY
+=========================== */
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #10172d;
+    color: #ffffff;
+    line-height: 1.6;
+}
+
+/* ===========================
+   CONTAINER
+=========================== */
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* ===========================
+   HEADER
+=========================== */
+
+header {
+    background: #16203b;
+    padding: 25px 0;
+    border-bottom: 2px solid #d7b26d;
+}
+
+header h1 {
+    text-align: center;
+    color: #d7b26d;
+    margin-bottom: 20px;
+}
+
+/* ===========================
+   NAVIGATION
+=========================== */
+
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: .3s;
+}
+
+nav a:hover {
+    color: #d7b26d;
+}
+
+/* ===========================
+   HERO
+=========================== */
+
+.hero {
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.hero h2 {
+    font-size: 48px;
+    color: #d7b26d;
+    margin-bottom: 25px;
+}
+
+.hero p {
+    font-size: 22px;
+    max-width: 800px;
+    margin: auto;
+    margin-bottom: 40px;
+}
+
+/* ===========================
+   BUTTON
+=========================== */
+
+.button {
+    display: inline-block;
+    padding: 15px 35px;
+    background: #d7b26d;
+    color: #10172d;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 8px;
+    transition: .3s;
+}
+
+.button:hover {
+    background: #f3cb7d;
+}
+
+/* ===========================
+   FEATURES
+=========================== */
+
+.features {
+    padding: 80px 0;
+}
+
+.features h2 {
+    text-align: center;
+    margin-bottom: 50px;
+    color: #d7b26d;
+}
+
+.cards {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: #16203b;
+    width: 320px;
+    padding: 30px;
+    border-radius: 12px;
+    text-align: center;
+    transition: .3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+}
+
+.card h3 {
+    color: #d7b26d;
+    margin-bottom: 15px;
+}
+
+/* ===========================
+   FOOTER
+=========================== */
+
+footer {
+    text-align: center;
+    padding: 30px;
+    background: #16203b;
+    margin-top: 80px;
+    border-top: 2px solid #d7b26d;
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media (max-width: 768px) {
+
+    .hero h2 {
+        font-size: 34px;
+    }
+
+    .hero p {
+        font-size: 18px;
+    }
+
+    .cards {
+        flex-direction: column;
+        align-items: center;
+    }
+}/* ===== MUSIC PAGE ===== */
+
+.music{
+    padding:60px 10%;
+    text-align:center;
+}
+
+.music-list{
+    margin-top:40px;
+}
+
+.track{
+    background:#1f2948;
+    padding:20px;
+    margin:25px auto;
+    border-radius:12px;
+    max-width:700px;
+}
+
+.track h3{
+    color:#d6b36a;
+    margin-bottom:10px;
+}
+
+.track p{
+    margin-bottom:15px;
+}/* ================= MUSIC PAGE ================= */
+
+.music{
+    padding:60px 10%;
+    text-align:center;
+}
+
+.music h2{
+    margin-bottom:20px;
+}
+
+.music p{
+    margin-bottom:30px;
+}
+
+.track{
+    background:#1f2948;
+    padding:25px;
+    margin:30px auto;
+    max-width:700px;
+    border-radius:12px;
+}
+
+.track h3{
+    color:#d6b36a;
+    margin-bottom:10px;
+}
+
+.track p{
+    margin-bottom:15px;
+}
+
+.track audio{
+    width:100%;
+}
+/* ===================================
+   RELEASES PAGE
+=================================== */
+
+.releases{
+    padding:60px 10%;
+    text-align:center;
+}
+
+.releases h2{
+    color:#d6b36a;
+    margin-bottom:20px;
+}
+
+.releases .intro{
+    max-width:800px;
+    margin:0 auto 40px;
+}
+
+.release-card{
+    background:#1f2948;
+    border-radius:14px;
+    padding:30px;
+    margin:30px auto;
+    max-width:750px;
+    box-shadow:0 6px 20px rgba(0,0,0,.35);
+    transition:.3s;
+}
+
+.release-card:hover{
+    transform:translateY(-6px);
+}
+
+.release-card h3{
+    color:#d6b36a;
+    margin-bottom:15px;
+}
+
+.release-info{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+    margin-bottom:20px;
+    font-weight:bold;
+}
+
+.release-card p{
+    margin-bottom:25px;
+    line-height:1.7;
+}
+
+.btn{
+    display:inline-block;
+    padding:12px 28px;
+    background:#d6b36a;
+    color:#111;
+    text-decoration:none;
+    border-radius:8px;
+    font-weight:bold;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:#f2cf86;
+}
+.release-card{
+    background:#253052;
+    border-radius:15px;
+    padding:35px;
+    margin:35px auto;
+    max-width:800px;
+    box-shadow:0 8px 25px rgba(0,0,0,.35);
+    transition:.3s;
+    border:1px solid rgba(214,179,106,.15);
+}
+
+.release-card:hover{
+    transform:translateY(-6px);
+    box-shadow:0 12px 30px rgba(0,0,0,.45);
+}
+
+.release-card h3{
+    font-size:2rem;
+    color:#d6b36a;
+    margin-bottom:20px;
+}
+
+.release-info{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    margin:20px 0;
+    flex-wrap:wrap;
+    font-size:1.05rem;
+}
+
+.release-card p{
+    max-width:650px;
+    margin:25px auto;
+    line-height:1.8;
+    font-size:1.1rem;
+}
+
+.btn{
+    display:inline-block;
+    background:#d6b36a;
+    color:#10172d;
+    padding:15px 35px;
+    border-radius:10px;
+    text-decoration:none;
+    font-weight:bold;
+    font-size:1rem;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:#f3cc74;
+    transform:scale(1.05);
+}
+.release-card h3{
+    font-size:2.2rem;
+    color:#d6b36a;
+    margin-bottom:18px;
+}
+.btn{
+    display:inline-block;
+    margin-top:20px;
+    padding:16px 40px;
+    background:#d6b36a;
+    color:#10172d;
+    text-decoration:none;
+    border-radius:10px;
+    font-size:18px;
+    font-weight:bold;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:#f0c96d;
+    transform:translateY(-3px);
+}
+.release-card{
+    transition:0.35s ease;
+}
+
+.release-card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 15px 35px rgba(0,0,0,.45);
+}
+/* ===========================
+   PORTFOLIO PAGE
+=========================== */
+
+.portfolio{
+
+    padding:80px 10%;
+    text-align:center;
+
+}
+
+.portfolio h2{
+
+    color:#d6b36a;
+    font-size:2.8rem;
+    margin-bottom:20px;
+
+}
+
+.portfolio-intro{
+
+    max-width:850px;
+    margin:0 auto 60px;
+    font-size:1.15rem;
+    line-height:1.8;
+
+}
+
+.portfolio-grid{
+
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+    gap:35px;
+
+}
+
+.portfolio-card{
+
+    background:#253052;
+    border-radius:16px;
+    overflow:hidden;
+
+    box-shadow:0 8px 25px rgba(0,0,0,.35);
+
+    transition:.35s;
+
+}
+
+.portfolio-card:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:0 14px 35px rgba(0,0,0,.45);
+
+}
+
+.portfolio-card img{
+
+    width:100%;
+    height:230px;
+    object-fit:cover;
+
+}
+
+.portfolio-card h3{
+
+    color:#d6b36a;
+    margin:25px 0 15px;
+
+}
+
+.portfolio-card p{
+
+    padding:0 20px 30px;
+    line-height:1.7;
+
+}
+.portfolio-card img{
+    width:100%;
+    height:260px;
+    object-fit:cover;
+    display:block;
+}
+.portfolio-card{
+    display:flex;
+    flex-direction:column;
+    justify-content:space-between;
+    min-height:500px;
+}
+.portfolio-card{
+    overflow:hidden;
+}
+
+.portfolio-card img{
+    transition:.5s;
+}
+
+.portfolio-card:hover img{
+    transform:scale(1.08);
+}
+.portfolio-card h3{
+    color:#d6b36a;
+    font-size:2rem;
+    margin:25px 0 15px;
+}
+.portfolio-card p{
+    color:#f2f2f2;
+    line-height:1.8;
+    padding:0 25px 35px;
+}
+.contact h2{
+    text-align:center;
+    font-size:3.2rem;
+    color:#d6b36a;
+    margin-bottom:20px;
+}
+.contact{
+    max-width:1200px;
+}
+.contact{
+    max-width:1100px;
+}
+.contact-form input,
+.contact-form textarea{
+
+transition:.3s;
+
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus{
+
+outline:none;
+
+border:2px solid #d6b36a;
+
+box-shadow:0 0 15px rgba(214,179,106,.4);
+
+}
+.contact-form button{
+
+transition:.3s;
+
+}
+
+.contact-form button:hover{
+
+transform:translateY(-3px);
+
+box-shadow:0 12px 30px rgba(214,179,106,.35);
+
+}

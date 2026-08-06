@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact | Ancient Echoes Studio</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+<style>
+
+.contact{
+    max-width:1200px;
+    margin:auto;
+    padding:80px 20px;
+}
+<h2>Contact Us</h2>
+
+<p>
+We are always open to new collaborations, soundtrack projects and creative ideas.
+Feel free to send us a message.
+</p>
+
+.contact h2{
+    text-align:center;
+    color:#d6b36a;
+    font-size:3rem;
+    margin-bottom:20px;
+}
+
+.contact p{
+    text-align:center;
+    color:#ddd;
+    font-size:1.1rem;
+    margin-bottom:60px;
+}
+
+.contact-container{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:40px;
+}
+
+.contact-info,
+.contact-form{
+
+    background:#252f57;
+    padding:40px;
+    border-radius:20px;
+
+    transition:.4s;
+}
+
+.contact-info:hover,
+.contact-form:hover{
+
+    transform:translateY(-8px);
+
+}
+
+.contact-info h3,
+.contact-form h3{
+
+    color:#d6b36a;
+    margin-bottom:25px;
+
+}
+
+.contact-info p{
+
+    text-align:left;
+    margin:15px 0;
+    color:#eee;
+
+}
+
+.contact-info a{
+
+    color:#d6b36a;
+    text-decoration:none;
+
+}
+
+.contact-info a:hover{
+
+    color:white;
+
+}
+
+.contact-form input,
+.contact-form textarea{
+
+    width:100%;
+    padding:15px;
+
+    margin-bottom:20px;
+
+    border:none;
+
+    border-radius:10px;
+
+    background:#10172f;
+
+    color:white;
+
+    font-size:16px;
+
+}
+
+.contact-form textarea{
+
+    height:180px;
+    resize:none;
+
+}
+
+.contact-form button{
+
+    width:100%;
+    padding:15px;
+
+    border:none;
+
+    border-radius:12px;
+
+    background:#d6b36a;
+
+    color:#111;
+
+    font-size:18px;
+
+    font-weight:bold;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.contact-form button:hover{
+
+    background:white;
+
+}
+
+.social{
+
+    display:flex;
+    gap:15px;
+    margin-top:30px;
+
+}
+
+.social a{
+
+    width:50px;
+    height:50px;
+
+    border-radius:50%;
+
+    background:#10172f;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-decoration:none;
+
+    font-size:24px;
+
+    transition:.3s;
+
+}
+
+.social a:hover{
+
+    background:#d6b36a;
+
+    transform:scale(1.1);
+
+}
+
+@media(max-width:900px){
+
+.contact-container{
+
+grid-template-columns:1fr;
+
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<h1>Ancient Echoes Studio</h1>
+
+<nav>
+
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="music.html">Music</a>
+<a href="releases.html">Releases</a>
+<a href="portfolio.html">Portfolio</a>
+<a href="contact.html">Contact</a>
+
+</nav>
+
+</header>
+
+<main>
+
+<section class="contact">
+
+<h2>Contact Us</h2>
+
+<p>
+We are always open to new collaborations, soundtrack projects and creative ideas.
+Feel free to send us a message.
+</p>
+
+<div class="contact-container">
+
+<div class="contact-info">
+
+<h3>Studio Information</h3>
+
+<p>📍 Chisinau, Moldova</p>
+
+<a href="mailto:arturpanciuc@gmail.com">
+    arturpanciuc@gmail.com
+</a>
+<p>🎵 Soundtracks & Fantasy Music</p>
+
+<p>🌍 Available Worldwide</p>
+
+<div class="social">
+
+<a href="#">🎧</a>
+
+<a href="#">▶</a>
+
+<a href="#">📷</a>
+
+<a href="#">🎼</a>
+
+</div>
+
+</div>
+
+<div class="contact-form">
+
+<h3>Send a Message</h3>
+
+<form>
+
+<input
+type="text"
+placeholder="Your Name"
+required>
+
+<input
+type="email"
+placeholder="Email Address"
+required>
+
+<input
+type="text"
+placeholder="Subject">
+
+<textarea
+placeholder="Write your message..."
+required></textarea>
+
+<button type="submit">
+
+Send Message
+
+</button>
+
+</form>
+
+</div>
+
+</div>
+
+</section>
+
+</main>
+
+<footer>
+
+<p>
+
+© 2026 Ancient Echoes Studio. All rights reserved.
+
+</p>
+
+</footer>
+
+</body>
+</html>
